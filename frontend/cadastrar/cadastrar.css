@@ -1,13 +1,17 @@
-* {
-    font-family: Arial, Helvetica, sans-serif;
+*{  
+    h1{
+         text-decoration: none;
+    }
 }
 
 body {
     background-color: #a7477f;
     color: white;
+    font-family: Arial, Helvetica, sans-serif;
 }
 
 header {
+    font-family: 'Comic Relief', cursive;
     background: white;
     padding: 30px;
     color: #a7477f;
@@ -16,6 +20,7 @@ header {
     a {
         color: #a7477f;
     }
+
 }
 
 main {
@@ -31,5 +36,18 @@ main {
         input {
             padding: 5px 10px;
         }
+    }
+}
+
+button {
+    background-color: white;
+    color: #a7477f;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    border-radius: 25px;
+
+    &:hover {
+        background-color: #f0f0f0;
     }
 }
